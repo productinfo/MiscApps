@@ -292,7 +292,6 @@
 				TargetAttributes = {
 					B9B6BD2E1AC9B0C100D13BBC = {
 						CreatedOnToolsVersion = 6.2;
-						DevelopmentTeam = 9D78DG5ACV;
 						ProvisioningStyle = Automatic;
 						SystemCapabilities = {
 							com.apple.Sandbox = {

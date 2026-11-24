@@ -418,11 +418,9 @@
 				ORGANIZATIONNAME = "CoreCode Limited";
 				TargetAttributes = {
 					B93844931699F79C001773E8 = {
-						DevelopmentTeam = 9D78DG5ACV;
 						ProvisioningStyle = Automatic;
 					};
 					B99AAB5E169B784700290EC5 = {
-						DevelopmentTeam = 9D78DG5ACV;
 						ProvisioningStyle = Automatic;
 					};
 				};

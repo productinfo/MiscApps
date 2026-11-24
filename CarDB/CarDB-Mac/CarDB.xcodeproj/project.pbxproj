@@ -181,7 +181,6 @@
 				ORGANIZATIONNAME = "CoreCode Limited";
 				TargetAttributes = {
 					B9EEFFA018A507C5000D938C = {
-						DevelopmentTeam = 9D78DG5ACV;
 						ProvisioningStyle = Automatic;
 						SystemCapabilities = {
 							com.apple.Sandbox = {
@@ -352,7 +351,6 @@
 				CODE_SIGN_ENTITLEMENTS = CarDB/CarDB.entitlements;
 				CODE_SIGN_IDENTITY = "Mac Developer";
 				COMBINE_HIDPI_IMAGES = YES;
-				DEVELOPMENT_TEAM = 9D78DG5ACV;
 				ENABLE_HARDENED_RUNTIME = YES;
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "CarDB/CarDB-Prefix.pch";
@@ -371,7 +369,6 @@
 				CODE_SIGN_ENTITLEMENTS = CarDB/CarDB.entitlements;
 				CODE_SIGN_IDENTITY = "Mac Developer";
 				COMBINE_HIDPI_IMAGES = YES;
-				DEVELOPMENT_TEAM = 9D78DG5ACV;
 				ENABLE_HARDENED_RUNTIME = YES;
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "CarDB/CarDB-Prefix.pch";

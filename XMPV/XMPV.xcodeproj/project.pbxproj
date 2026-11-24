@@ -348,7 +348,6 @@
 				ORGANIZATIONNAME = CoreCode;
 				TargetAttributes = {
 					B90386A9164AEF75006502A2 = {
-						DevelopmentTeam = 9D78DG5ACV;
 					};
 				};
 			};

@@ -187,43 +187,8 @@ NSProcessInfo *processInfo;
 
 	if ((openChoice)choice == openSupportRequestMail)
 	{
-#if defined(TARGET_OS_MAC) && TARGET_OS_MAC && !TARGET_OS_IPHONE
-        BOOL optionDown = ([NSEvent modifierFlags] & NSEventModifierFlagOption) != 0;
-#endif
-
-		NSString *encodedPrefs = @"";
-
-#if defined(TARGET_OS_MAC) && TARGET_OS_MAC && !TARGET_OS_IPHONE
-#if (__MAC_OS_X_VERSION_MIN_REQUIRED < 1090)
-#pragma clang diagnostic push
-#pragma clang diagnostic ignored "-Wdeprecated-declarations"
-#pragma clang diagnostic ignored "-Wundeclared-selector"
-#pragma clang diagnostic ignored "-Wselector"
-#endif
-		if (optionDown && (NSAppKitVersionNumber >= (int)NSAppKitVersionNumber10_9))
-			encodedPrefs = [self.prefsURL.contents performSelector:@selector(base64EncodedStringWithOptions:) withObject:@(0)];
-#if (__MAC_OS_X_VERSION_MIN_REQUIRED < 1090)
-#pragma clang diagnostic pop
-#endif
-#endif
-
-		urlString = makeString(@"mailto:%@?subject=%@ v%@ (%i) Support Request%@&body=Insert Support Request Here\n\n\n\nP.S: Hardware: %@ Software: %@%@\n%@",
-							   OBJECT_OR([[NSBundle mainBundle] objectForInfoDictionaryKey:@"FeedbackEmail"], kFeedbackEmail),
-							   cc.appName,
-							   cc.appVersionString,
-							   cc.appBuild,
-#ifdef USE_SECURITY
-							   makeString(@" (License code: %@)", cc.appSHA),
-#else
-							   @"",
-#endif
-							   _machineType(),
-							   [[NSProcessInfo processInfo] operatingSystemVersionString],
-							   ([cc.appCrashLogs count] ? makeString(@" Problems: %li", (unsigned long)[cc.appCrashLogs count]) : @""),
-							   encodedPrefs
-							   );
-
-
+        NSRunAlertPanel(@"Unsupported", @"Support is no longer available for this free and unsupported app", @"OK", nil, nil);
+        return;
 	}
 	else if ((openChoice)choice == openBetaSignupMail)
 		urlString = makeString(@"mailto:%@?subject=%@ Beta Versions&body=Hello\nI would like to test upcoming beta versions of %@.\nBye\n",

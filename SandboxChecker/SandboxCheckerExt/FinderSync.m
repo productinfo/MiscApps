@@ -128,13 +128,13 @@
 
             NSString *signing = [self signingOfApp:url];
 
-            if ([signing contains:@"satisfies its Designated Requirement"])
+            if ([signing containsString:@"satisfies its Designated Requirement"])
             {
                 NSString *entitlements = [self entitlementsOfApp:url];
 
                 hashName.defaultInt = 2; // not sandboxed
 
-                if ([entitlements contains:@"<?xml"])
+                if ([entitlements containsString:@"<?xml"])
                 {
                     NSString *plistString = [@"<?xml" stringByAppendingString:[entitlements split:@"<?xml"][1]];
                     NSData* plistData = [plistString dataUsingEncoding:NSUTF8StringEncoding];

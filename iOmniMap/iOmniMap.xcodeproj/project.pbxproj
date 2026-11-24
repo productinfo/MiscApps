@@ -357,7 +357,6 @@
 				ORGANIZATIONNAME = "CoreCode Limited";
 				TargetAttributes = {
 					B9F3CE0D14A1F5590009F8EA = {
-						DevelopmentTeam = 9D78DG5ACV;
 						SystemCapabilities = {
 							com.apple.Maps.iOS = {
 								enabled = 1;
